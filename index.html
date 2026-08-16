@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R Company | Worli Police Camp</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#071321;--blue:#19c7ff;--blue2:#0877b5;--white:#fff;--muted:#64748b;--light:#f4f8fc}
+body{font-family:Inter,Arial,sans-serif;background:var(--light);color:#17202b;line-height:1.5}
+::selection{background:var(--blue);color:#071321}
+header{position:sticky;top:0;z-index:10;background:rgba(7,19,33,.92);backdrop-filter:blur(14px);color:#fff;padding:17px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff14}
+.logo{font-size:27px;font-weight:900;letter-spacing:1px;color:var(--blue)}nav a{color:#fff;text-decoration:none;margin-left:22px;font-weight:700;transition:.2s}nav a:hover{color:var(--blue)}
+.hero{min-height:86vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;padding:50px 7%;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 15%,#1c6795 0,#0d304d 30%,#071321 72%)}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(2px);opacity:.25}.hero:before{width:420px;height:420px;border:1px solid #19c7ff;top:-190px;left:-120px}.hero:after{width:520px;height:520px;border:1px solid #19c7ff;right:-180px;bottom:-250px}
+.hero>div{position:relative;z-index:1}.hero h1{font-size:clamp(48px,8vw,90px);letter-spacing:-3px;text-shadow:0 10px 35px #0008}.hero p{font-size:21px;margin:15px 0 28px;color:#dbe9f5}
+.btn{display:inline-block;background:linear-gradient(135deg,#19c7ff,#0aa0dd);color:#06101b;padding:15px 30px;border-radius:30px;text-decoration:none;font-weight:900;box-shadow:0 10px 30px #19c7ff45;transition:.25s}.btn:hover{transform:translateY(-3px);box-shadow:0 15px 35px #19c7ff60}
+section{padding:70px 7%}.title{text-align:center;font-size:clamp(30px,4vw,42px);margin-bottom:38px;letter-spacing:-1px}.title:after{content:"";display:block;width:58px;height:4px;border-radius:5px;background:var(--blue);margin:13px auto 0}.about{max-width:900px;margin:auto;text-align:center;font-size:18px;line-height:1.9;color:#475569}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:25px;max-width:900px;margin:auto}.card{background:rgba(255,255,255,.92);padding:32px;border-radius:24px;text-align:center;box-shadow:0 18px 45px #0b294012;border:1px solid #e4edf5;transition:.3s}.card:hover{transform:translateY(-8px);box-shadow:0 25px 55px #0b294020}.avatar{width:120px;height:120px;margin:auto auto 18px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#19c7ff,#1264b4);color:#fff;font-size:30px;font-weight:900;box-shadow:0 12px 30px #0877b530}.role{color:#0877b5;font-weight:bold;margin-top:7px}
+.shop{background:#071321;color:#fff}.shop .title{color:#fff}.product{max-width:800px;margin:auto;background:#fff;color:#17202b;border-radius:26px;padding:34px;box-shadow:0 25px 65px #0005}.shirt{height:250px;border-radius:20px;background:radial-gradient(circle at 50% 25%,#263d50,#101820 65%);display:flex;align-items:center;justify-content:center;color:white;font-size:31px;font-weight:900;margin-bottom:25px;letter-spacing:2px;box-shadow:inset 0 0 50px #0007}.price{font-size:32px;color:#0877b5;font-weight:900;margin:8px 0 20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}label{font-weight:bold;font-size:14px}input,select{width:100%;padding:13px;border:1px solid #ccd5df;border-radius:10px;margin-top:6px;font-size:16px}.full{grid-column:1/-1}.submit{width:100%;margin-top:18px;padding:16px;border:0;border-radius:13px;background:linear-gradient(135deg,#19c7ff,#0aa0dd);color:#06101b;font-weight:900;font-size:17px;cursor:pointer;box-shadow:0 10px 25px #19c7ff35;transition:.2s}.submit:hover{transform:translateY(-2px)}
+.contact{text-align:center;background:#eaf5fb}footer{background:#040a11;color:#cbd5e1;text-align:center;padding:28px}
+.popup{position:fixed;inset:0;background:#000b;z-index:100;display:flex;align-items:center;justify-content:center;padding:20px}.popup-box{background:#fff;border-radius:24px;padding:35px;max-width:470px;width:100%;text-align:center;box-shadow:0 20px 70px #0008}.popup-box h2{color:#0877b5;margin-bottom:12px}.person{background:#f2f7fb;padding:16px;border-radius:14px;margin:12px 0;font-size:18px}.close{margin-top:15px;border:0;background:#071321;color:#fff;padding:12px 28px;border-radius:25px;font-weight:bold;cursor:pointer}
+@media(max-width:700px){header{flex-direction:column;gap:12px}nav a{margin:0 6px;font-size:13px}.grid{grid-template-columns:1fr}.full{grid-column:auto}}
+</style>
+</head>
+<body>
+
+<div class="popup" id="leadershipPopup">
+  <div class="popup-box">
+    <h2>R COMPANY</h2>
+    <p>Worli Police Camp</p>
+    <div class="person"><strong>Chairman</strong><br>Ayush Avinash Bhadange</div>
+    <div class="person"><strong>Vice Chairman</strong><br>Darsh Jadhav</div>
+    <button class="close" onclick="document.getElementById('leadershipPopup').style.display='none'">ENTER WEBSITE</button>
+  </div>
+</div>
+
+<header>
+<div class="logo">R COMPANY</div>
+<nav><a href="#home">Home</a><a href="#about">About</a><a href="#leaders">Leadership</a><a href="#tshirt">T-Shirt</a><a href="#contact">Contact</a></nav>
+</header>
+
+<section class="hero" id="home">
+<div><h1>R COMPANY</h1><p>Worli Police Camp • Unity • Teamwork • Community</p><a class="btn" href="#tshirt">BOOK T-SHIRT ₹350</a></div>
+</section>
+
+<section id="about"><h2 class="title">About R Company</h2><div class="about">
+<p>R Company is a group based in Worli Police Camp, Mumbai, bringing members together through unity, teamwork, activities and community spirit.</p>
+</div></section>
+
+<section id="leaders"><h2 class="title">Our Leadership</h2><div class="cards">
+<div class="card"><div class="avatar">AA</div><h2>Ayush Avinash Bhadange</h2><p class="role">Chairman</p></div>
+<div class="card"><div class="avatar">DJ</div><h2>Darsh Jadhav</h2><p class="role">Vice Chairman</p></div>
+</div></section>
+
+<section class="shop" id="tshirt"><h2 class="title">R Company T-Shirt Booking</h2>
+<div class="product"><div class="shirt">R<br>COMPANY</div><h2>Official R Company T-Shirt</h2><div class="price">₹350 / T-Shirt</div>
+<form onsubmit="book(event)"><div class="grid">
+<div><label>Name</label><input id="name" required></div><div><label>Mobile</label><input id="mobile" pattern="[0-9]{10}" maxlength="10" required></div>
+<div><label>Size</label><select id="size" required><option value="">Select Size</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select></div>
+<div><label>Quantity</label><input id="qty" type="number" min="1" max="20" value="1" required></div>
+<div class="full"><label>Room / Building</label><input id="location" placeholder="Worli Police Camp" required></div>
+</div><button class="submit">BOOK NOW — ₹350 EACH</button></form>
+</div></section>
+
+<section id="contact" class="contact"><h2 class="title">Contact</h2><p><strong>R Company, Worli Police Camp, Mumbai</strong></p><p style="margin-top:10px">Chairman: Ayush Avinash Bhadange</p><p style="margin-top:6px">Vice Chairman: Darsh Jadhav</p><p style="margin-top:10px">Phone: +91 9326035106</p></section>
+<footer>© 2026 R Company • Worli Police Camp</footer>
+
+<script>
+function book(e){
+ e.preventDefault();
+ const n=document.getElementById('name').value,m=document.getElementById('mobile').value,s=document.getElementById('size').value,q=document.getElementById('qty').value,l=document.getElementById('location').value;
+ const total=350*Number(q);
+ const id='RC-'+Date.now().toString().slice(-6);
+ alert('BOOKING CONFIRMED!\\n\\nBooking ID: '+id+'\\nName: '+n+'\\nSize: '+s+'\\nQuantity: '+q+'\\nTotal: ₹'+total+'\\nLocation: '+l);
+}
+</script>
+</body>
+</html>
